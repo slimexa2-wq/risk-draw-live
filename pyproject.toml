@@ -1,0 +1,10 @@
+[project]
+name = "risk-draw-live"
+version = "2.0.0"
+description = "11月风险异常抽查顺序实时抽签后端与大屏/手机端"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "pydantic>=2.0.0",
+    "uvicorn>=0.30.0",
+]
